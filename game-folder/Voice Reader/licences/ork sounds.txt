@@ -1,0 +1,9 @@
+Ork grunts and nose breaths. Every recording used is CC0 (public domain): free to use and share, no credit needed.
+Grunts (g1 to g3):
+- Pig_Grunts_Snorts_Breathing_Hackney_City_Farm.wav by tompallant, freesound.org sound 257858
+- A pig grunting, grumbling and falling asleep by felix.blume, freesound.org sound 158746
+- mixed with grunts made by the ork voices themselves (Qwen3-TTS)
+Nose breaths (i1 to i4):
+- Sneeze and Sniffle 44hzStereo.wav by higginsdj, freesound.org sound 93030
+- Breathing_scared.wav by Adam_N, freesound.org sound 166125
+Fetched as clips from github.com/karolpiczak/ESC-50, whose LICENSE file lists each clip's own licence. Cut, filtered, lowered in pitch and matched to the ork voices.

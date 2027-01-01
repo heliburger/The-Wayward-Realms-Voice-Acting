@@ -1,0 +1,848 @@
+{
+ "people": {
+  "human-man": {
+   "words": "A man of about forty with a deep, warm, slightly rough natural British accent, like a villager in a high quality fantasy drama.",
+   "plain": "human-man",
+   "guides": {
+    "sad": "human-man-sad",
+    "weep": "human-man-weep",
+    "angry": "human-man-angry"
+   },
+   "moods": {
+    "plain": "He speaks calmly and naturally, at an easy pace.",
+    "excited": "He sounds happy and excited, smiling and lively, but still in a grown, natural voice. Not shrill.",
+    "sad": "He is grieving and close to tears. His voice is low, heavy and broken, with long pauses, shaky breaths and a lump in the throat.",
+    "weep": "He is weeping openly, sobbing and crying as he speaks. His voice cracks and trembles, with gasping breaths and sobs between the words.",
+    "angry": "He sounds angry and bitter, firm and hard, in a low, controlled voice. Not screaming.",
+    "afraid": "He is frightened. His voice is low, hushed and trembling, with quick shaky breaths. Not shrill."
+   },
+   "pitch": 103
+  },
+  "human-man-2": {
+   "words": "A noble, wise high elf lord with a refined upper-class British accent, smooth and resonant.",
+   "plain": "human-man-2",
+   "guides": {
+    "weep": "human-man-2-weep"
+   },
+   "moods": {},
+   "pitch": 138
+  },
+  "human-woman": {
+   "words": "A woman of about thirty-five with a warm, rich, natural British accent and a clear mid-range voice, like a villager in a high quality fantasy drama.",
+   "plain": "human-woman",
+   "guides": {
+    "excited": "human-woman-excited",
+    "sad": "human-woman-sad",
+    "weep": "human-woman-weep",
+    "angry": "human-woman-angry"
+   },
+   "moods": {
+    "plain": "She speaks calmly and naturally, at an easy pace.",
+    "excited": "She sounds happy and excited, smiling and lively, but still in a grown, natural voice. Not shrill.",
+    "sad": "She is grieving and close to tears. Her voice is low, heavy and broken, with long pauses, shaky breaths and a lump in the throat.",
+    "weep": "She is weeping openly, sobbing and crying as she speaks. Her voice cracks and trembles, with gasping breaths and sobs between the words.",
+    "angry": "She sounds angry and bitter, firm and hard, in a low, controlled voice. Not screaming.",
+    "afraid": "She is frightened. Her voice is low, hushed and trembling, with quick shaky breaths. Not shrill."
+   },
+   "pitch": 200
+  },
+  "human-woman-2": {
+   "words": "A noble, wise high elf lady with a refined upper-class British accent, low, smooth and graceful.",
+   "plain": "human-woman-2",
+   "guides": {
+    "weep": "human-woman-2-weep"
+   },
+   "moods": {
+    "excited": "She is deeply happy and moved, warm and glowing with joy, lively, but her voice stays low, rich and dignified.",
+    "weep": "She is crying hard, sobbing as she speaks. Her voice cracks and trembles, rising and breaking, gasping for breath between words, still in her refined British voice."
+   },
+   "pitch": 198
+  },
+  "elf-man": {
+   "words": "An ageless high elf lord from Norway. A smooth, warm, resonant baritone, noble, wise and calm.",
+   "plain": "elf-man",
+   "guides": {
+    "excited": "elf-man-excited",
+    "weep": "elf-man-weep",
+    "angry": "elf-man-angry"
+   },
+   "moods": {
+    "sad": "He is grieving and close to tears. Low, heavy, shaky and slow, a lump in the throat. He keeps his clear, native Norwegian accent and soft lilting melody in every word.",
+    "excited": "He is deeply happy and moved, glowing with joy, lively and quick, big rising and falling tune, but his voice stays low, rich and dignified. He keeps his clear, native Norwegian accent and soft lilting melody in every word.",
+    "angry": "He is furious, voice raised, hard, cold and threatening, every word cutting. He keeps his clear, native Norwegian accent and soft lilting melody in every word.",
+    "weep": "He is crying hard, sobbing as he speaks, voice cracking and trembling, rising and breaking, gasping for breath between words. He keeps his clear, native Norwegian accent and soft lilting melody in every word.",
+    "plain": "Speaks calmly with a clear, native Norwegian accent, a soft lilting sing-song melody.",
+    "afraid": "He is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind. He keeps his clear, native Norwegian accent and soft lilting melody in every word."
+   },
+   "pitch": 110
+  },
+  "elf-man-2": {
+   "words": "An ageless high elf lord from Norway. A smooth, warm, resonant baritone, noble, wise and calm.",
+   "plain": "elf-man-2",
+   "guides": {
+    "excited": "elf-man-2-excited",
+    "weep": "elf-man-2-weep"
+   },
+   "moods": {
+    "sad": "He is grieving and close to tears. Low, heavy, shaky and slow, a lump in the throat. He keeps his clear, native Norwegian accent and soft lilting melody in every word.",
+    "excited": "He is deeply happy and moved, glowing with joy, lively and quick, big rising and falling tune, but his voice stays low, rich and dignified. He keeps his clear, native Norwegian accent and soft lilting melody in every word.",
+    "angry": "He is furious, voice raised, hard, cold and threatening, every word cutting. He keeps his clear, native Norwegian accent and soft lilting melody in every word.",
+    "weep": "He is crying hard, sobbing as he speaks, voice cracking and trembling, rising and breaking, gasping for breath between words. He keeps his clear, native Norwegian accent and soft lilting melody in every word.",
+    "plain": "Speaks calmly with a clear, native Norwegian accent, a soft lilting sing-song melody.",
+    "afraid": "He is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind. He keeps his clear, native Norwegian accent and soft lilting melody in every word."
+   },
+   "pitch": 118
+  },
+  "elf-woman": {
+   "words": "An ageless high elf lady from Norway. A smooth, warm, low alto voice, noble, wise and graceful.",
+   "plain": "elf-woman",
+   "guides": {
+    "excited": "elf-woman-excited",
+    "weep": "elf-woman-weep"
+   },
+   "moods": {
+    "plain": "Speaks calmly with a clear, native Norwegian accent, a soft lilting sing-song melody.",
+    "excited": "She is deeply happy and moved, glowing with joy, lively and quick, big rising and falling tune, but her voice stays low, rich and dignified. She keeps her clear, native Norwegian accent and soft lilting melody in every word.",
+    "sad": "She is grieving and close to tears. Low, heavy, shaky and slow, a lump in the throat. She keeps her clear, native Norwegian accent and soft lilting melody in every word.",
+    "weep": "She is crying hard, sobbing as she speaks, voice cracking and trembling, rising and breaking, gasping for breath between words. She keeps her clear, native Norwegian accent and soft lilting melody in every word.",
+    "angry": "She is furious, voice raised, hard, cold and threatening. She speaks slowly and deliberately, and pronounces every word fully and clearly. She keeps her clear, native Norwegian accent and soft lilting melody in every word.",
+    "afraid": "She is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind. She keeps her clear, native Norwegian accent and soft lilting melody in every word."
+   },
+   "pitch": 188
+  },
+  "elf-woman-2": {
+   "words": "An ageless high elf lady from Norway. A smooth, warm, low alto voice, noble, wise and graceful.",
+   "plain": "elf-woman-2",
+   "guides": {
+    "excited": "elf-woman-2-excited",
+    "weep": "elf-woman-2-weep",
+    "angry": "elf-woman-2-angry"
+   },
+   "moods": {
+    "plain": "Speaks calmly with a clear, native Norwegian accent, a soft lilting sing-song melody.",
+    "excited": "She is deeply happy and moved, glowing with joy, lively and quick, big rising and falling tune, but her voice stays low, rich and dignified. She keeps her clear, native Norwegian accent and soft lilting melody in every word.",
+    "sad": "She is grieving and close to tears. Low, heavy, shaky and slow, a lump in the throat. She keeps her clear, native Norwegian accent and soft lilting melody in every word.",
+    "weep": "She is crying hard, sobbing as she speaks, voice cracking and trembling, rising and breaking, gasping for breath between words. She keeps her clear, native Norwegian accent and soft lilting melody in every word.",
+    "angry": "She is furious, voice raised, hard, cold and threatening, every word cutting. She keeps her clear, native Norwegian accent and soft lilting melody in every word.",
+    "afraid": "She is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind. She keeps her clear, native Norwegian accent and soft lilting melody in every word."
+   },
+   "pitch": 186
+  },
+  "dwarf-man": {
+   "words": "A stout dwarf man with a strong Scottish accent.",
+   "plain": "dwarf-man",
+   "guides": {
+    "weep": "dwarf-man-weep",
+    "excited": "dwarf-man-excited"
+   },
+   "moods": {
+    "plain": "He speaks calmly and naturally, with a lively tune.",
+    "sad": "He is grieving, broken-hearted and close to tears. Low, heavy, shaky and slow, a lump in the throat, trembling breaths.",
+    "weep": "He is crying hard. Sobbing and weeping loudly as he speaks, voice high, cracking and trembling, gasping for breath between words.",
+    "angry": "He is furious! Shouting with rage, loud, harsh and threatening, voice raised, spitting out every word.",
+    "afraid": "He is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind.",
+    "excited": "He shouts with joy! Overjoyed, thrilled, laughing with excitement, voice high, loud and fast, big rising and falling tune. He keeps his strong Scottish accent in every word."
+   },
+   "pitch": 105
+  },
+  "dwarf-woman": {
+   "words": "A stout, gruff dwarf woman from Glasgow with a strong Scottish accent, rolling her R sounds.",
+   "plain": "dwarf-woman",
+   "guides": {
+    "excited": "dwarf-woman-excited"
+   },
+   "moods": {
+    "sad": "She is grieving and close to tears. Low, heavy, shaky and slow, a lump in the throat. She keeps her strong Scottish accent in every word, rolling her R sounds.",
+    "angry": "She is furious, shouting with rage, loud, harsh and threatening. She keeps her strong Scottish accent in every word, rolling her R sounds.",
+    "weep": "She is crying hard, sobbing as she speaks, voice cracking and trembling, gasping for breath between words. She keeps her strong Scottish accent in every word, rolling her R sounds.",
+    "excited": "She is overjoyed, laughing with excitement, lively and loud, big rising and falling tune. She keeps her strong Scottish accent in every word, rolling her R sounds.",
+    "plain": "She speaks calmly and naturally, with a lively tune.",
+    "afraid": "She is frightened. Voice trembling, hushed and tense, quick shaky breaths. She keeps her strong Scottish accent in every word, rolling her R sounds."
+   },
+   "pitch": 178
+  },
+  "ork-man": {
+   "words": "A gruff old ork warrior man. Very deep, hoarse, gravelly, growling voice, blunt and heavy.",
+   "plain": "ork-man",
+   "guides": {
+    "weep": "ork-man-weep",
+    "excited": "ork-man-excited"
+   },
+   "moods": {
+    "weep": "He is weeping. Crying as he speaks, sobbing breaths, voice breaking, but it stays very low, hoarse and gravelly.",
+    "excited": "He is overjoyed, loud and lively, laughing with rough delight, big rising and falling tune, but his voice stays very deep, hoarse and gravelly, never high.",
+    "angry": "He is furious! Raging, loud, harsh and threatening, growling out every word, in his very deep, gravelly voice."
+   },
+   "pitch": 82,
+   "sounds": {
+    "grunt": {
+     "clips": [
+      "ork-man-grunt1.wav",
+      "ork-man-grunt2.wav",
+      "ork-man-grunt3.wav"
+     ],
+     "per_line": 0.29,
+     "skip": [
+      "weep"
+     ]
+    },
+    "inhale": {
+     "clips": [
+      "ork-man-inhale1.wav",
+      "ork-man-inhale2.wav",
+      "ork-man-inhale3.wav",
+      "ork-man-inhale4.wav"
+     ],
+     "per_line": 0.57,
+     "skip": []
+    }
+   }
+  },
+  "ork-woman": {
+   "words": "A gruff ork warrior woman, clearly female. Hoarse, gravelly, growling woman's voice, blunt and heavy.",
+   "plain": "ork-woman",
+   "guides": {
+    "excited": "ork-woman-excited",
+    "angry": "ork-woman-angry",
+    "weep": "ork-woman-weep"
+   },
+   "moods": {
+    "plain": "She speaks calmly and naturally, with a lively tune.",
+    "excited": "She is pleased and proud, hearty and eager, a rough growling chuckle in the voice, with a rising and falling tune. The voice stays low, hoarse and gravelly.",
+    "sad": "She is grieving, broken-hearted and close to tears. Low, heavy, hoarse, shaky and slow, a lump in the throat, trembling breaths.",
+    "angry": "She is furious. A loud, harsh, threatening growl, spitting out every word. The voice stays low, hoarse and gravelly.",
+    "weep": "She is weeping. Crying as she speaks, sobbing breaths, voice breaking, but it stays very low, hoarse and gravelly."
+   },
+   "pitch": 164,
+   "sounds": {
+    "grunt": {
+     "clips": [
+      "ork-woman-grunt1.wav",
+      "ork-woman-grunt2.wav",
+      "ork-woman-grunt3.wav"
+     ],
+     "per_line": 0.29,
+     "skip": [
+      "weep"
+     ]
+    },
+    "inhale": {
+     "clips": [
+      "ork-woman-inhale1.wav",
+      "ork-woman-inhale2.wav",
+      "ork-woman-inhale3.wav",
+      "ork-woman-inhale4.wav"
+     ],
+     "per_line": 0.57,
+     "skip": []
+    }
+   }
+  },
+  "ogre-man": {
+   "words": "A giant ogre man. Extremely deep, slow, booming voice, yet gentle, thoughtful and clever, like a kind giant who loves books.",
+   "plain": "ogre-man",
+   "guides": {
+    "weep": "ogre-man-weep",
+    "angry": "ogre-man-angry"
+   },
+   "moods": {
+    "plain": "He speaks calmly and warmly, slow and thoughtful, with a gentle tune.",
+    "excited": "He is very pleased and glad. A warm, deep chuckle in the voice, hearty and eager, with a rising and falling tune. The voice stays very deep and low, never high.",
+    "sad": "He is grieving, broken-hearted and close to tears. Very low, heavy, shaky and slow, a lump in the throat, trembling breaths.",
+    "angry": "He is furious! Deep, thundering, booming rage, loud and threatening, hitting every word hard. The voice stays deep.",
+    "weep": "He is crying hard. Sobbing as he speaks, gasping for breath between the words, the deep voice breaking and trembling with grief."
+   },
+   "pitch": 79
+  },
+  "ogre-woman": {
+   "words": "A giant ogre woman. Deep, rich, slow woman's voice, gentle, thoughtful and clever, like a kind giant who loves books.",
+   "plain": "ogre-woman",
+   "guides": {
+    "weep": "ogre-woman-weep",
+    "angry": "ogre-woman-angry",
+    "excited": "ogre-woman-excited"
+   },
+   "moods": {
+    "plain": "She speaks calmly and warmly, slow and thoughtful, with a gentle tune.",
+    "excited": "She is delighted and very happy. A warm, deep chuckle in the voice, eager and lively, with a rising and falling tune. The voice stays low and rich, never high or shrill.",
+    "sad": "She is grieving, broken-hearted and close to tears. Very low, heavy, shaky and slow, a lump in the throat, trembling breaths.",
+    "angry": "She is furious! Deep, thundering, booming rage, loud and threatening, hitting every word hard. The voice stays deep.",
+    "weep": "She is crying hard. Sobbing as she speaks, gasping for breath between the words, the low, deep voice breaking and trembling with grief."
+   },
+   "pitch": 152
+  },
+  "goblin-man": {
+   "words": "A small goblin man. Light, quick, cheeky, playful and clever, smooth and never scratchy. He keeps to his normal speaking pitch.",
+   "plain": "goblin-man",
+   "guides": {
+    "excited": "goblin-man-excited",
+    "angry": "goblin-man-angry",
+    "weep": "goblin-man-weep"
+   },
+   "moods": {
+    "plain": "He speaks quickly and playfully, with a cheeky, bouncing tune.",
+    "excited": "He is pleased and lively, with a cheeky grin in the voice, quick and bouncing.",
+    "sad": "He is grieving, broken-hearted and close to tears. Quiet, heavy and shaky, a lump in the throat, trembling breaths.",
+    "angry": "He is angry. Fast, snapping and spiteful.",
+    "weep": "He is crying hard. Sobbing as he speaks, gasping for breath between the words, the small voice breaking and trembling with grief."
+   },
+   "pitch": 175
+  },
+  "goblin-woman": {
+   "words": "A small goblin woman. Light, quick, cheeky, playful and clever, smooth and soft-edged, never sharp. She keeps to her normal speaking pitch.",
+   "plain": "goblin-woman",
+   "guides": {
+    "excited": "goblin-woman-excited",
+    "angry": "goblin-woman-angry",
+    "weep": "goblin-woman-weep"
+   },
+   "moods": {
+    "plain": "She speaks quickly and playfully, with a cheeky, bouncing tune.",
+    "excited": "She is pleased and lively, with a cheeky grin in the voice, quick and bouncing.",
+    "sad": "She is grieving, broken-hearted and close to tears. Small, high, shaky voice, a lump in the throat, trembling breaths.",
+    "angry": "She is angry. Fast, snapping and spiteful.",
+    "weep": "She is weeping. Crying as she speaks, sobbing breaths, voice breaking, low and heavy, the pitch stays down."
+   },
+   "pitch": 300
+  },
+  "cambion-man": {
+   "words": "A half-demon man from a fantasy game. Deep, dark, velvety voice, clear, charming and menacing.",
+   "plain": "cambion-man",
+   "guides": {
+    "weep": "cambion-man-weep"
+   },
+   "moods": {
+    "plain": "He speaks calmly and naturally, with a lively tune.",
+    "excited": "He is overjoyed and thrilled, laughing with wicked delight, lively and fast, big rising and falling tune, but his voice stays low and dark.",
+    "sad": "He is grieving, broken-hearted and close to tears. Low, heavy, shaky and slow, a lump in the throat, trembling breaths.",
+    "angry": "He is furious! Raging, loud, harsh and threatening, spitting out every word, in his low, dark voice.",
+    "afraid": "He is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind.",
+    "weep": "He is crying hard. Sobbing and weeping loudly as he speaks, deep voice cracking, breaking and trembling, gasping for breath between the words, long broken pauses."
+   },
+   "pitch": 103,
+   "effect": "Cambion"
+  },
+  "cambion-woman": {
+   "words": "A half-demon woman from a fantasy game. Low, dark, velvety voice, clear, charming and menacing.",
+   "plain": "cambion-woman",
+   "guides": {
+    "weep": "cambion-woman-weep",
+    "excited": "cambion-woman-excited"
+   },
+   "moods": {
+    "plain": "She speaks calmly and naturally, with a lively tune.",
+    "excited": "She is delighted and thrilled, a low wicked laugh in her voice, lively and quick, purring with pleasure, always low and dark, never high.",
+    "sad": "She is grieving, broken-hearted and close to tears. Low, heavy, shaky and slow, a lump in the throat, trembling breaths.",
+    "angry": "She is furious! Raging, loud, harsh and threatening, spitting out every word, in her low, dark voice.",
+    "afraid": "She is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind.",
+    "weep": "She is weeping. Crying as she speaks, voice breaking and trembling, sobbing breaths between the words, still in her low, dark, velvety voice."
+   },
+   "pitch": 171,
+   "effect": "Cambion"
+  },
+  "fey-man": {
+   "words": "A dark elf man, several hundred years old. A deep, raspy, gravelly voice, dry, stern and scornful. Refined upper-class British accent.",
+   "plain": "fey-man",
+   "guides": {
+    "weep": "fey-man-weep",
+    "angry": "fey-man-angry"
+   },
+   "moods": {
+    "plain": "He speaks calmly and naturally, with a lively tune.",
+    "excited": "He is overjoyed and thrilled, laughing with delight, lively and quick, big rising and falling tune, but his voice stays deep, raspy and never goes high.",
+    "sad": "He is grieving, broken-hearted and close to tears. Low, heavy, shaky and slow, a lump in the throat, trembling breaths, still in his deep, raspy voice.",
+    "angry": "He is furious, full of cold, bitter rage. Loud and threatening, biting out every word with contempt, in his deep, raspy voice. Not screaming.",
+    "afraid": "He is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind, still in his deep, raspy voice.",
+    "weep": "He is crying hard. Sobbing and weeping as he speaks, voice cracking, breaking and trembling, gasping for breath between the words, still in his deep, raspy voice."
+   },
+   "pitch": 105
+  },
+  "fey-man-2": {
+   "words": "A dark elf man. A smooth, cold, silky voice, sly and sardonic. Refined upper-class British accent.",
+   "plain": "fey-man-2",
+   "guides": {
+    "weep": "fey-man-2-weep",
+    "excited": "fey-man-2-excited",
+    "angry": "fey-man-2-angry"
+   },
+   "moods": {
+    "plain": "He speaks calmly and naturally, with a lively tune.",
+    "excited": "He is delighted and pleased, smiling broadly, a soft sly laugh in his voice, lively and quick, always in his low, smooth, silky voice. Never loud, never high.",
+    "sad": "He is grieving, broken-hearted and close to tears. Low, heavy, shaky and slow, a lump in the throat, trembling breaths, still in his smooth, silky voice.",
+    "angry": "He is furious, full of cold, bitter rage. Loud and threatening, biting out every word with contempt, in his smooth, silky voice. Not screaming.",
+    "afraid": "He is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind, still in his smooth, silky voice.",
+    "weep": "He is crying hard. Sobbing and weeping as he speaks, voice cracking, breaking and trembling, gasping for breath between the words, still in his smooth, silky voice."
+   },
+   "pitch": 121
+  },
+  "fey-woman": {
+   "words": "A dark elf woman, several hundred years old. A low, husky, throaty voice, dry, stern and proud. Refined upper-class British accent.",
+   "plain": "fey-woman",
+   "guides": {
+    "weep": "fey-woman-weep"
+   },
+   "moods": {
+    "plain": "She speaks calmly and naturally, with a lively tune.",
+    "excited": "She is overjoyed and thrilled, laughing with delight, lively and quick, big rising and falling tune, but her voice stays low, husky and never goes high.",
+    "sad": "She is grieving, broken-hearted and close to tears. Low, heavy, shaky and slow, a lump in the throat, trembling breaths, still in her low, husky voice.",
+    "angry": "She is furious, full of cold, bitter rage. Loud and threatening, biting out every word with contempt, in her low, husky voice. Not screaming.",
+    "afraid": "She is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind, still in her low, husky voice.",
+    "weep": "She is crying hard. Sobbing and weeping as she speaks, voice cracking, breaking and trembling, gasping for breath between the words, still in her low, husky voice."
+   },
+   "pitch": 162
+  },
+  "fey-woman-2": {
+   "words": "A dark elf woman. A smooth, rich, velvety voice, cool, sly and dangerous. Refined upper-class British accent.",
+   "plain": "fey-woman-2",
+   "guides": {
+    "weep": "fey-woman-2-weep",
+    "excited": "fey-woman-2-excited"
+   },
+   "moods": {
+    "plain": "She speaks calmly and naturally, with a lively tune.",
+    "excited": "She is overjoyed and thrilled, laughing with delight, lively and quick, big rising and falling tune, but her voice stays smooth, velvety and never goes high.",
+    "sad": "She is grieving, broken-hearted and close to tears. Low, heavy, shaky and slow, a lump in the throat, trembling breaths, still in her smooth, velvety voice.",
+    "angry": "She is furious, full of cold, bitter rage. Loud and threatening, biting out every word with contempt, in her smooth, velvety voice. Not screaming.",
+    "afraid": "She is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind, still in her smooth, velvety voice.",
+    "weep": "She is crying hard. Sobbing and weeping as she speaks, voice cracking, breaking and trembling, gasping for breath between the words, still in her smooth, velvety voice."
+   },
+   "pitch": 197
+  }
+ },
+ "clips": {
+  "human-man": {
+   "text": "The market opens at dawn, and the bridge to the north is quiet at this time of year.",
+   "rvq": "human-man.rvq",
+   "spk": "human-man.spk",
+   "sha": "93d487faa55c4ee4"
+  },
+  "human-man-sad": {
+   "text": "They told me this morning. I keep thinking he will walk through that door.",
+   "rvq": "human-man-sad.rvq",
+   "spk": "human-man.spk",
+   "sha": "2d9c9e75df2e1895"
+  },
+  "human-man-weep": {
+   "text": "Oh, no... no... he's gone. My boy is gone... I can't... I can't bear it.",
+   "rvq": "human-man-weep.rvq",
+   "spk": "human-man.spk",
+   "sha": "4e530e1d55dfc110"
+  },
+  "human-man-angry": {
+   "text": "How dare you show your face here! After everything you did to my family!",
+   "rvq": "human-man-angry.rvq",
+   "spk": "human-man.spk",
+   "sha": "993e21afb67712cb"
+  },
+  "human-man-2": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "human-man-2.rvq",
+   "spk": "human-man-2.spk",
+   "sha": "2284f05231dce2d9"
+  },
+  "human-man-2-weep": {
+   "text": "Oh no... no, no! He's gone! My boy is gone! Ohh...",
+   "rvq": "human-man-2-weep.rvq",
+   "spk": "human-man-2.spk",
+   "sha": "03ff632d18250677"
+  },
+  "human-woman": {
+   "text": "The market opens at dawn, and the bridge to the north is quiet at this time of year.",
+   "rvq": "human-woman.rvq",
+   "spk": "human-woman.spk",
+   "sha": "686e003eceec7fbf"
+  },
+  "human-woman-excited": {
+   "text": "You did it! I knew you could! Wait until the whole village hears about this!",
+   "rvq": "human-woman-excited.rvq",
+   "spk": "human-woman.spk",
+   "sha": "8c47b05170a513d9"
+  },
+  "human-woman-sad": {
+   "text": "They told me this morning. I keep thinking he will walk through that door.",
+   "rvq": "human-woman-sad.rvq",
+   "spk": "human-woman.spk",
+   "sha": "0c43679927ca7d64"
+  },
+  "human-woman-weep": {
+   "text": "Oh, no... no... he's gone. My boy is gone... I can't... I can't bear it.",
+   "rvq": "human-woman-weep.rvq",
+   "spk": "human-woman.spk",
+   "sha": "db3a66a70de236b9"
+  },
+  "human-woman-angry": {
+   "text": "How dare you show your face here! After everything you did to my family!",
+   "rvq": "human-woman-angry.rvq",
+   "spk": "human-woman.spk",
+   "sha": "24b556ec78e86101"
+  },
+  "human-woman-2": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "human-woman-2.rvq",
+   "spk": "human-woman-2.spk",
+   "sha": "daa75b40de7f5e32"
+  },
+  "human-woman-2-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "human-woman-2-weep.rvq",
+   "spk": "human-woman-2.spk",
+   "sha": "5ebd6da2a170d5dd"
+  },
+  "elf-man": {
+   "text": "You have come far, traveller. These woods were old before your kings were born. Walk softly here, and listen to the river.",
+   "rvq": "elf-man.rvq",
+   "spk": "elf-man.spk",
+   "sha": "68357d1d64c42ab4"
+  },
+  "elf-man-excited": {
+   "text": "The sea remembers every ship that ever sailed north. Stay with us tonight, traveller, and I will tell you the old story.",
+   "rvq": "elf-man-excited.rvq",
+   "spk": "elf-man.spk",
+   "sha": "725625fd4bb664a7"
+  },
+  "elf-man-weep": {
+   "text": "The sea remembers every ship that ever sailed north. Stay with us tonight, traveller, and I will tell you the old story.",
+   "rvq": "elf-man-weep.rvq",
+   "spk": "elf-man.spk",
+   "sha": "fdf9ffd3dc23a771"
+  },
+  "elf-man-angry": {
+   "text": "The sea remembers every ship that ever sailed north. Stay with us tonight, traveller, and I will tell you the old story.",
+   "rvq": "elf-man-angry.rvq",
+   "spk": "elf-man.spk",
+   "sha": "39a8d032b90d939d"
+  },
+  "elf-man-2": {
+   "text": "You have come far, traveller. These woods were old before your kings were born. Walk softly here, and listen to the river.",
+   "rvq": "elf-man-2.rvq",
+   "spk": "elf-man-2.spk",
+   "sha": "f1facfbfcd4541b1"
+  },
+  "elf-man-2-excited": {
+   "text": "The sea remembers every ship that ever sailed north. Stay with us tonight, traveller, and I will tell you the old story.",
+   "rvq": "elf-man-2-excited.rvq",
+   "spk": "elf-man-2.spk",
+   "sha": "e97049c384193f46"
+  },
+  "elf-man-2-weep": {
+   "text": "The sea remembers every ship that ever sailed north. Stay with us tonight, traveller, and I will tell you the old story.",
+   "rvq": "elf-man-2-weep.rvq",
+   "spk": "elf-man-2.spk",
+   "sha": "dafd942d36f44251"
+  },
+  "elf-woman": {
+   "text": "You have come far, traveller. These woods were old before your kings were born. Walk softly here, and listen to the river.",
+   "rvq": "elf-woman.rvq",
+   "spk": "elf-woman.spk",
+   "sha": "e5cd05f46c29fb11"
+  },
+  "elf-woman-excited": {
+   "text": "The sea remembers every ship that ever sailed north. Stay with us tonight, traveller, and I will tell you the old story.",
+   "rvq": "elf-woman-excited.rvq",
+   "spk": "elf-woman.spk",
+   "sha": "27b508dc866a72bc"
+  },
+  "elf-woman-weep": {
+   "text": "The sea remembers every ship that ever sailed north. Stay with us tonight, traveller, and I will tell you the old story.",
+   "rvq": "elf-woman-weep.rvq",
+   "spk": "elf-woman.spk",
+   "sha": "779a960723e8595e"
+  },
+  "elf-woman-2": {
+   "text": "You have come far, traveller. These woods were old before your kings were born. Walk softly here, and listen to the river.",
+   "rvq": "elf-woman-2.rvq",
+   "spk": "elf-woman-2.spk",
+   "sha": "76e9b6a0a6becda2"
+  },
+  "elf-woman-2-excited": {
+   "text": "The sea remembers every ship that ever sailed north. Stay with us tonight, traveller, and I will tell you the old story.",
+   "rvq": "elf-woman-2-excited.rvq",
+   "spk": "elf-woman-2.spk",
+   "sha": "27b508dc866a72bc"
+  },
+  "elf-woman-2-weep": {
+   "text": "The sea remembers every ship that ever sailed north. Stay with us tonight, traveller, and I will tell you the old story.",
+   "rvq": "elf-woman-2-weep.rvq",
+   "spk": "elf-woman-2.spk",
+   "sha": "c6d353f0e991992d"
+  },
+  "elf-woman-2-angry": {
+   "text": "The sea remembers every ship that ever sailed north. Stay with us tonight, traveller, and I will tell you the old story.",
+   "rvq": "elf-woman-2-angry.rvq",
+   "spk": "elf-woman-2.spk",
+   "sha": "5bb8bfc784594d3e"
+  },
+  "dwarf-man": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "dwarf-man.rvq",
+   "spk": "dwarf-man.spk",
+   "sha": "b2db4f05c0abfe47"
+  },
+  "dwarf-man-weep": {
+   "text": "Oh, no... no, no! He's gone! My boy is gone! Ohh... I can't... I can't",
+   "rvq": "dwarf-man-weep.rvq",
+   "spk": "dwarf-man.spk",
+   "sha": "dec2698d277a61b2"
+  },
+  "dwarf-man-excited": {
+   "text": "You found her! I can hardly believe it! Oh, thank you, thank you!",
+   "rvq": "dwarf-man-excited.rvq",
+   "spk": "dwarf-man.spk",
+   "sha": "e7ee85cdbe4ed64f"
+  },
+  "dwarf-woman": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "dwarf-woman.rvq",
+   "spk": "dwarf-woman.spk",
+   "sha": "32d7cb68ea33e091"
+  },
+  "dwarf-woman-excited": {
+   "text": "You found her! I can hardly believe it! Oh, thank you, thank you!",
+   "rvq": "dwarf-woman-excited.rvq",
+   "spk": "dwarf-woman.spk",
+   "sha": "575267a998e8cc0f"
+  },
+  "ork-man": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "ork-man.rvq",
+   "spk": "ork-man.spk",
+   "sha": "370a5d181d522d13"
+  },
+  "ork-man-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "ork-man-weep.rvq",
+   "spk": "ork-man.spk",
+   "sha": "1a2c436b4c6b9f82"
+  },
+  "ork-man-excited": {
+   "text": "You found her! I can hardly believe it! Oh, thank you, thank you!",
+   "rvq": "ork-man-excited.rvq",
+   "spk": "ork-man.spk",
+   "sha": "367a84f4e215ae33"
+  },
+  "ork-woman": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "ork-woman.rvq",
+   "spk": "ork-woman.spk",
+   "sha": "3c1c02a3e590cef5"
+  },
+  "ork-woman-excited": {
+   "text": "You found her! I can hardly believe it! Oh, thank you, thank you!",
+   "rvq": "ork-woman-excited.rvq",
+   "spk": "ork-woman.spk",
+   "sha": "6a9a309ec4c34137"
+  },
+  "ork-woman-angry": {
+   "text": "Get out of my house! You have some nerve, coming back here!",
+   "rvq": "ork-woman-angry.rvq",
+   "spk": "ork-woman.spk",
+   "sha": "dada4a42680affda"
+  },
+  "ork-woman-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "ork-woman-weep.rvq",
+   "spk": "ork-woman.spk",
+   "sha": "76cafafd290314e2"
+  },
+  "ogre-man": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "ogre-man.rvq",
+   "spk": "ogre-man.spk",
+   "sha": "4bc4ba9cbf9af097"
+  },
+  "ogre-man-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "ogre-man-weep.rvq",
+   "spk": "ogre-man.spk",
+   "sha": "b9ed7590c3ca6196"
+  },
+  "ogre-man-angry": {
+   "text": "Get out of my house! You have some nerve, coming back here!",
+   "rvq": "ogre-man-angry.rvq",
+   "spk": "ogre-man.spk",
+   "sha": "00afee94e663fe42"
+  },
+  "ogre-woman": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "ogre-woman.rvq",
+   "spk": "ogre-woman.spk",
+   "sha": "3ebbd45ab8629bf2"
+  },
+  "ogre-woman-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "ogre-woman-weep.rvq",
+   "spk": "ogre-woman.spk",
+   "sha": "2f08daf194dec0f3"
+  },
+  "ogre-woman-angry": {
+   "text": "Get out of my house! You have some nerve, coming back here!",
+   "rvq": "ogre-woman-angry.rvq",
+   "spk": "ogre-woman.spk",
+   "sha": "175ddb1e7d1844da"
+  },
+  "ogre-woman-excited": {
+   "text": "You found her! I can hardly believe it! Oh, thank you, thank you!",
+   "rvq": "ogre-woman-excited.rvq",
+   "spk": "ogre-woman.spk",
+   "sha": "73290c2fec21d218"
+  },
+  "goblin-man": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "goblin-man.rvq",
+   "spk": "goblin-man.spk",
+   "sha": "7baf0e6a77e7e361"
+  },
+  "goblin-man-excited": {
+   "text": "You found her! I can hardly believe it! Oh, thank you, thank you!",
+   "rvq": "goblin-man-excited.rvq",
+   "spk": "goblin-man.spk",
+   "sha": "eb1e28899f049aed"
+  },
+  "goblin-man-angry": {
+   "text": "Get out of my house! You have some nerve, coming back here!",
+   "rvq": "goblin-man-angry.rvq",
+   "spk": "goblin-man.spk",
+   "sha": "f1182ceadda40b12"
+  },
+  "goblin-man-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "goblin-man-weep.rvq",
+   "spk": "goblin-man.spk",
+   "sha": "0dd29b5ad8cc4ad3"
+  },
+  "goblin-woman": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "goblin-woman.rvq",
+   "spk": "goblin-woman.spk",
+   "sha": "3082eb0d1d6bdbc7"
+  },
+  "goblin-woman-excited": {
+   "text": "You found her! I can hardly believe it! Oh, thank you, thank you!",
+   "rvq": "goblin-woman-excited.rvq",
+   "spk": "goblin-woman.spk",
+   "sha": "59186ab4979cbec4"
+  },
+  "goblin-woman-angry": {
+   "text": "Get out of my house! You have some nerve, coming back here!",
+   "rvq": "goblin-woman-angry.rvq",
+   "spk": "goblin-woman.spk",
+   "sha": "76e712f562c6fa3a"
+  },
+  "goblin-woman-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "goblin-woman-weep.rvq",
+   "spk": "goblin-woman.spk",
+   "sha": "cee4ba7f5d8a3ded"
+  },
+  "cambion-man": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "cambion-man.rvq",
+   "spk": "cambion-man.spk",
+   "sha": "181c1aa5efb808ac"
+  },
+  "cambion-man-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "cambion-man-weep.rvq",
+   "spk": "cambion-man.spk",
+   "sha": "e5b487e4cfd0abd0"
+  },
+  "cambion-woman": {
+   "text": "The bridge is open again. You can reach the mill before dark.",
+   "rvq": "cambion-woman.rvq",
+   "spk": "cambion-woman.spk",
+   "sha": "9b5c903851c4f395"
+  },
+  "cambion-woman-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "cambion-woman-weep.rvq",
+   "spk": "cambion-woman.spk",
+   "sha": "995a9abecd93a23b"
+  },
+  "cambion-woman-excited": {
+   "text": "You found her! I can hardly believe it! Oh, thank you, thank you!",
+   "rvq": "cambion-woman-excited.rvq",
+   "spk": "cambion-woman.spk",
+   "sha": "c3773b3aa6bbb520"
+  },
+  "fey-man": {
+   "text": "So, you can see me. Most of your kind cannot. Speak with care, traveller, for I remember every promise that is made to me.",
+   "rvq": "fey-man.rvq",
+   "spk": "fey-man.spk",
+   "sha": "5f7bae8cb676cf91"
+  },
+  "fey-man-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "fey-man-weep.rvq",
+   "spk": "fey-man.spk",
+   "sha": "9979104bcf686436"
+  },
+  "fey-man-angry": {
+   "text": "Get out of my house! You have some nerve, coming back here!",
+   "rvq": "fey-man-angry.rvq",
+   "spk": "fey-man.spk",
+   "sha": "ee43deefc157dff9"
+  },
+  "fey-man-2": {
+   "text": "So, you can see me. Most of your kind cannot. Speak with care, traveller, for I remember every promise that is made to me.",
+   "rvq": "fey-man-2.rvq",
+   "spk": "fey-man-2.spk",
+   "sha": "df6fbcae49d591b8"
+  },
+  "fey-man-2-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "fey-man-2-weep.rvq",
+   "spk": "fey-man-2.spk",
+   "sha": "4932e005b74dcb97"
+  },
+  "fey-man-2-excited": {
+   "text": "You found her! I can hardly believe it! Oh, thank you, thank you!",
+   "rvq": "fey-man-2-excited.rvq",
+   "spk": "fey-man-2.spk",
+   "sha": "efb4afc8ceca098e"
+  },
+  "fey-man-2-angry": {
+   "text": "Get out of my house! You have some nerve, coming back here!",
+   "rvq": "fey-man-2-angry.rvq",
+   "spk": "fey-man-2.spk",
+   "sha": "1e1cf45c92f06224"
+  },
+  "fey-woman": {
+   "text": "So, you can see me. Most of your kind cannot. Speak with care, traveller, for I remember every promise that is made to me.",
+   "rvq": "fey-woman.rvq",
+   "spk": "fey-woman.spk",
+   "sha": "3c7776b09a2c6284"
+  },
+  "fey-woman-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "fey-woman-weep.rvq",
+   "spk": "fey-woman.spk",
+   "sha": "8044a43045300f29"
+  },
+  "fey-woman-2": {
+   "text": "So, you can see me. Most of your kind cannot. Speak with care, traveller, for I remember every promise that is made to me.",
+   "rvq": "fey-woman-2.rvq",
+   "spk": "fey-woman-2.spk",
+   "sha": "3c6ad80dcbb0b1e0"
+  },
+  "fey-woman-2-weep": {
+   "text": "We lost the farm this winter. I don't know how we will feed the children.",
+   "rvq": "fey-woman-2-weep.rvq",
+   "spk": "fey-woman-2.spk",
+   "sha": "6d157f248f089763"
+  },
+  "fey-woman-2-excited": {
+   "text": "You found her! I can hardly believe it! Oh, thank you, thank you!",
+   "rvq": "fey-woman-2-excited.rvq",
+   "spk": "fey-woman-2.spk",
+   "sha": "6b513679fa3043a1"
+  }
+ },
+ "moods": {
+  "excited": "{They} shouts with joy! Overjoyed, thrilled, laughing with excitement, voice high, loud and fast, big rising and falling tune.",
+  "sad": "{They} is grieving, broken-hearted and close to tears. Low, heavy, shaky and slow, a lump in the throat, trembling breaths.",
+  "weep": "{They} is crying hard. Sobbing and weeping loudly as he speaks, voice high, cracking and trembling, gasping for breath between words.",
+  "angry": "{They} is furious! Shouting with rage, loud, harsh and threatening, voice raised, spitting out every word.",
+  "plain": "{They} speaks calmly and naturally, with a lively tune.",
+  "afraid": "{They} is frightened. Voice trembling, hushed and tense, quick shaky breaths, as if something is close behind."
+ }
+}

@@ -1,0 +1,28 @@
+diff --git a/src/qwen.cpp b/src/qwen.cpp
+index 0974624..42f5587 100644
+--- a/src/qwen.cpp
++++ b/src/qwen.cpp
+@@ -684,7 +684,9 @@ enum qt_status qt_synthesize(struct qt_context * q, const struct qt_tts_params *
+     const bool has_lat_spk   = params->ref_spk_emb && params->ref_spk_dim > 0;
+     const bool has_lat_codes = params->ref_codes && params->ref_T > 0;
+ 
+-    if ((params->ref_audio_24k || has_lat_spk) && mt != "base") {
++    // Ready-made voice latents also work with voice_design models: the
++    // instruction then says how the given voice should feel.
++    if ((params->ref_audio_24k && mt != "base") || (has_lat_spk && mt != "base" && mt != "voice_design")) {
+         qt_set_error("--ref-wav / --ref-spk is only valid for base models (loaded: %s)", mt.c_str());
+         if (out) {
+             qt_audio_free(out);
+diff --git a/tools/tts-server.cpp b/tools/tts-server.cpp
+index 3811535..1a06fd0 100644
+--- a/tools/tts-server.cpp
++++ b/tools/tts-server.cpp
+@@ -150,7 +150,7 @@ int main(int argc, char ** argv) {
+     // reference, so both payloads are refused on any other model type.
+     be.register_voice = [q](const tts_voice_upload & up, std::string & err) -> bool {
+         const std::string mt = qt_model_type(q);
+-        if (mt != "base") {
++        if (mt != "base" && mt != "voice_design") {
+             err = "voice registration is only valid for base models (loaded: " + mt + ")";
+             return false;
+         }

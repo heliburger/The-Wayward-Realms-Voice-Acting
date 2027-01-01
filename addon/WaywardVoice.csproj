@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>WaywardVoice</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <!-- Build with: dotnet build -c Release -p:GameFolder="path to the game folder" -->
+    <GameDlls Condition="'$(GameDlls)'==''">$(GameFolder)\WaywardRealms_Data\Managed</GameDlls>
+    <LoaderDlls Condition="'$(LoaderDlls)'==''">$(GameFolder)\BepInEx\core</LoaderDlls>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDlls)/UnityEngine*.dll;$(GameDlls)/Wayward.*.dll;$(GameDlls)/OLG.dll;$(LoaderDlls)/BepInEx.dll" Private="false" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+# Made on each computer. Never share these: they hold saved people, settings and logs.
+data/
+.venv/
+models/
+tts-server.exe
+log.txt
+__pycache__/
+*.pyc
+*.zip
+!game-folder/Voice Reader/acting/engine.zip
+# Build leftovers
+bin/
+obj/
+# Game files must never be added
+WaywardRealms_Data/
+build/
