@@ -7,12 +7,13 @@ import sys
 import threading
 import time
 import tkinter as tk
+import webbrowser
 from pathlib import Path
 from tkinter import ttk
 
 import get_voices
 
-from . import win
+from . import updates, win
 from .acting import Actors, how_many
 from .casting import NARRATOR_VOICE, RACES, SEXES, NpcStore
 from .link import GameLink
@@ -99,6 +100,7 @@ class App:
                             font=("Segoe UI", size, "bold" if bold else "normal"), **kw)
         self.status = label(r, "Starting up...", GOLD, 14, True, wraplength=440)
         self.status.pack(fill="x", pady=(0, 10))
+        self.update = ttk.Button(r, text="Get the new version", command=lambda: webbrowser.open(updates.PAGE))   # shown when there is one
 
         card = tk.Frame(r, bg=CARD, padx=14, pady=12)
         card.pack(fill="x")
@@ -221,12 +223,17 @@ class App:
                 self.getting = "Getting the voices, this one time."
                 get_voices.light(lambda how_far: setattr(self, "getting", f"Getting the voices, this one time: {how_far}"))
                 self.getting = None
+            try:
+                get_voices.engine()
+            except OSError:
+                log.exception("the voice engine could not be unpacked")
             synth = self.synth = Synth(HOME / "models", HOME / "acting")
             sp = Speaker(synth, on_error=lambda m: self.inbox.put(("note", m)))
             sp.rate, sp.volume = self.settings.get("rate", RATE), self.settings.get("volume", 1.0)
             more = not synth.actors and get_voices.acting_wanted()
             self.acting = None if synth.actors or more else False
             self.inbox.put(("loaded", sp))
+            threading.Thread(target=self.look_for_update, daemon=True).start()
             if more:
                 self.get_acting(synth)
             self.inbox.put(("acting", synth.start_actors()))
@@ -236,6 +243,10 @@ class App:
         except Exception as e:
             log.exception("start up")
             self.inbox.put(("broken", f"I could not start: {e}"))
+
+    def look_for_update(self):
+        if not (DATA / "do not check for updates.txt").exists():
+            self.inbox.put(("update", updates.newer()))
 
     def get_acting(self, synth):
         """The big download, while the simpler voices already read. They stay in use if it fails."""
@@ -270,6 +281,15 @@ class App:
             self.note, self.note_until = data, time.monotonic() + 8
         elif what == "broken":
             self.trouble = data
+        elif what == "update":
+            if data:
+                self.update.pack(fill="x", pady=(0, 10), after=self.status)
+                if self.settings.get("told") != data:         # said once, the button stays
+                    self.settings["told"] = data
+                    self.save_settings()
+                    if self.speaker and self.on:
+                        self.speaker.say("There is a new version of the voice reader. Press the button in my window to get it.",
+                                         NARRATOR_VOICE, interrupt=False)
         elif what == "close":
             self.close()
         elif what == "acting":

@@ -19,11 +19,17 @@ That is all. **Start the game.** The voice reader opens by itself.
 
 You need about 4 GB of free space.
 
+## New versions
+
+When there is a new version, the reader tells you and shows a button. The button opens this page. Close the game, download the zip again, and copy it over the old one. Your saved voices stay.
+
+To turn this check off, make an empty text file called `do not check for updates.txt` in `Voice Reader\data`.
+
 ## What it does
 
 - Each race has its own voices. Each person keeps the same voice every time you meet them.
 - The voices can sound happy, sad, tearful, angry or afraid.
-- It runs on your own PC. Your game text is never sent to the internet. It only goes online to download the voices.
+- It runs on your own PC. Your game text is never sent to the internet. It only goes online to download the voices, and to look for a new version when it opens.
 - It only reads from the game. It does not change your game or your saves.
 
 This is a fan-made add-on. It is not made or approved by OnceLost Games. No game files are included.
@@ -62,6 +68,7 @@ To open it yourself, use `Start Voice Reader.bat` in the `Voice Reader` folder.
 - `game-folder/Voice Reader/wayward/` is the Python reader.
 - `engine/` explains how the voice engine was built.
 - `tools/make_release.py` makes the download. It adds Python and BepInEx, each from its own home.
+- For a new version: change `VERSION` in `wayward/updates.py`, make the download, and put it on the `download` branch with the same number in `version.txt`.
 - Tests: install `tools/requirements.txt` and `pytest`, set `PYTHONPATH` to `game-folder/Voice Reader`, then run `pytest tests`.
 
 ## Licence

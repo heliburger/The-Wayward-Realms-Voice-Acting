@@ -136,12 +136,16 @@ def acting_wanted():
     return bool(ctypes.windll.kernel32.IsProcessorFeaturePresent(40))       # AVX2
 
 
-def acting(tell=lambda words: None):
-    engine, program = home / "acting" / "engine.zip", home / "acting" / "tts-server.exe"
-    if engine.exists():
+def engine():
+    """Takes the voice engine out of its zip: the first time, and again when a new version brings a new one."""
+    pack, program = home / "acting" / "engine.zip", home / "acting" / "tts-server.exe"
+    if pack.exists():
         new = program.with_suffix(".new")
-        with zipfile.ZipFile(engine) as z, z.open("tts-server.exe") as src, open(new, "wb") as out:
+        with zipfile.ZipFile(pack) as z, z.open("tts-server.exe") as src, open(new, "wb") as out:
             shutil.copyfileobj(src, out)
         os.replace(new, program)
-        engine.unlink()
+        pack.unlink()
+
+
+def acting(tell=lambda words: None):
     _get(ACTING, tell)
