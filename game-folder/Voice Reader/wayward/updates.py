@@ -4,8 +4,8 @@ import re
 import urllib.request
 
 VERSION = "1.1"
-PAGE = "https://github.com/heliburger/Wayward-Realms-Voice-Acting"
-LATEST = "https://raw.githubusercontent.com/heliburger/Wayward-Realms-Voice-Acting/download/version.txt"
+PAGE = "https://github.com/heliburger/The-Wayward-Realms-Voice-Acting"
+LATEST = "https://raw.githubusercontent.com/heliburger/The-Wayward-Realms-Voice-Acting/download/version.txt"
 log = logging.getLogger("wayward")
 
 

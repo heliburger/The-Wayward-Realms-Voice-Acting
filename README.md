@@ -6,7 +6,7 @@ Voice acting for the dialogue in The Wayward Realms playtest. It reads the conve
 
 You need **Windows 10 or 11** and **The Wayward Realms Playtest** on Steam.
 
-1. **Download** [Wayward-Voice-Reader.zip](https://github.com/heliburger/Wayward-Realms-Voice-Acting/raw/download/Wayward-Voice-Reader.zip).
+1. **Download** [Wayward-Voice-Reader.zip](https://github.com/heliburger/The-Wayward-Realms-Voice-Acting/raw/download/Wayward-Voice-Reader.zip).
 2. **Open the game's main folder.** In Steam, right-click the game, then **Manage**, then **Browse local files**. Close the game if it is open.
 3. **Open the zip** and copy everything inside it into that folder.
 
